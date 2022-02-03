@@ -5,3 +5,6 @@ Here is my documentation.
 | col1 | col2 | col3 |
 --- | --- | ---
 | col1text | col2text | col3text |
+
+
+![This is the Firewatch Emblem](https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/firewatch%20pic%202.png)
