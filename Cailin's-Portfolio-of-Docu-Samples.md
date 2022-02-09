@@ -15,4 +15,4 @@ Here is my documentation.
 
 [cailin.mcgowan@gmail.com](mailto:cailin.mcgowan@gmail.com)
 
-[https://www.youtube.com/watch?v=Z-vZuBX0Cmk](link)
+[Link to Video](https://www.youtube.com/watch?v=Z-vZuBX0Cmk)
