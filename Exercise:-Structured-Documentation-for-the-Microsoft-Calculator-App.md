@@ -8,15 +8,30 @@
 ## What is the Calculator App?
 
 ### Summary
-- In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page.
+The calculator app offers both standard features for doing basic arithmetic as well as some optional advanced features for more specialized calculations. This guide will explain how to use the app's features to fit your needs.
 
 ### Detailed Overview
 - In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
+The app offers a number of standard calculation options, including:
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+Additionally, the app also contains advanced features such as:
+- a scientific calculator
+- a graphing function
+- a programming feature
+- a tool for date calculation
+
+
+
 
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 
+
 ## How to Use the Calculator App
 
-### Basic Functions
+### Standard Functions
 ### Advanced Functions
