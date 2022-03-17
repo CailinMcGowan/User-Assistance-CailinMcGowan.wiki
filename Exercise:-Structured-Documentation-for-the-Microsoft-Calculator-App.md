@@ -1,11 +1,11 @@
 # Table of Contents
-1. [What is the Calculator App?](What-is-the-Calculator-App?)
-2. [How to Use the Calculator App](How-to-Use-the-Calculator-App)
+1. [About the Calculator App](#About-the-Calculator-App)
+2. [How to Use the Calculator App](#How-to-Use-the-Calculator-App)
 
 
 # The Microsoft Calculator App
 
-## What is the Calculator App?
+## About the Calculator App
 
 ### Summary
 The calculator app offers both standard features for doing basic arithmetic as well as some optional advanced features for more specialized calculations. This guide will explain how to use the app's features to fit your needs.
@@ -20,6 +20,7 @@ The app offers a number of standard calculator functions, including:
 
 ![This is the Standard view of your calculator app](https://user-images.githubusercontent.com/98917816/158855755-d602a574-94c1-45e6-9797-f4b6a44e371d.png)
 
+<img src="https://user-images.githubusercontent.com/98917816/158855755-d602a574-94c1-45e6-9797-f4b6a44e371d.png" width="150" height="225">
 
 Additionally, the app also contains advanced features such as:
 - a scientific calculator
