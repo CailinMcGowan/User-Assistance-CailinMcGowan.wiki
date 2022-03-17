@@ -1,11 +1,11 @@
 # Table of Contents
-1. [Creating Titles and Subtitles](Creating-Titles-and-Subtitles)
-2. [Creating Bulleted & Numbered Lists](Creating-Bulleted-&-Numbered-Lists)
-3. [Creating a Table](Creating-a-Table)
-4. [Adding an Image from Your Repository](Adding-an-Image-from-Your-Repository)
-5. [Linking to an Email Address](Linking-to-an-Email-Address)
-6. [Resizing an Image from Your Repository](Resizing-an-Image-from-Your-Repository)
-7. [Linking to an Online Video](Linking-to-an-Online-Video)
+1. [Creating Titles and Subtitles](#Creating-Titles-and-Subtitles)
+2. [Creating Bulleted and Numbered Lists](#Creating-Bulleted-and-Numbered-Lists)
+3. [Creating a Table](#Creating-a-Table)
+4. [Adding an Image from Your Repository](#Adding-an-Image-from-Your-Repository)
+5. [Linking to an Email Address](#Linking-to-an-Email-Address)
+6. [Resizing an Image from Your Repository](#Resizing-an-Image-from-Your-Repository)
+7. [Linking to an Online Video](#Linking-to-an-Online-Video)
 
 
 ## **Creating Titles and Subtitles**
@@ -22,7 +22,7 @@ Here is my documentation.
 | col1text | col2text | col3text |
 
 
-## **Creating Bulleted & Numbered Lists**
+## **Creating Bulleted and Numbered Lists**
 
 ### Bulleted Lists:
 - Item 1
