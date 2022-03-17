@@ -12,7 +12,7 @@ The calculator app offers both standard features for doing basic arithmetic as w
 
 ### Detailed Overview
 - In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
-The app offers a number of standard calculation options, including:
+The app offers a number of standard calculator functions, including:
 - Addition
 - Subtraction
 - Multiplication
