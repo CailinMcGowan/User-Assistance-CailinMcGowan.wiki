@@ -18,6 +18,9 @@ The app offers a number of standard calculator functions, including:
 - Multiplication
 - Division
 
+![This is the Standard view of your calculator app](https://user-images.githubusercontent.com/98917816/158855755-d602a574-94c1-45e6-9797-f4b6a44e371d.png)
+
+
 Additionally, the app also contains advanced features such as:
 - a scientific calculator
 - a graphing function
