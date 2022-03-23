@@ -26,20 +26,21 @@ The image below shows the Standard view of the app:
 
 
 Additionally, the app also contains advanced features such as:
-- a scientific calculator
-- a graphing function
-- a programming feature
-- a tool for date calculation
+- Scientific mode
+- Graphing mode
+- Programmer mode
+- Date Calculation tool
 
 | Function  | Screen View |
 | ------------- | ------------- |
-| **Scientific Calculator:**<br>Calculate more complex equations using trigonometry, logarithms, <br> absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
-| **Graphing Calculator:**<br> Create your desired functions in **Equation Mode** (left image), then<br>toggle into **Graphing Mode** (right image) to see them displayed visually.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
-| Content Cell  | Content Cell  |
+| <u>Scientific mode:</u><br>Calculate more complex equations using trigonometry, logarithms, <br> absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
+| <u>Graphing mode:</u><br> Create your desired functions in **Equation Mode**, then use the toggle button <br> (circled in image) to see your equation displayed in **Graphing Mode**.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> |
+| <u>Programmer mode:</u><br> Switch between different number systems (binary, decimal, hexidecimal, <br>and octal). The **Bitwise** function allows you to include logic gates, and <br> the **Bitshift** [FILL IN MORE DETAILS HERE].| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Programmer.png" width="200" height="300">  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/13204887162880d9717c61f5577686100742cc93/Calculator%20Screenshot,%20Graphing.png
+https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/ebdaa3cd6aa89544981bdb2334232084b3b1657d/Calculator%20Screenshot,%20Programmer.png
+
 
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
