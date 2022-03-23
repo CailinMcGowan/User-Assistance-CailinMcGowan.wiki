@@ -34,11 +34,10 @@ Additionally, the app also contains advanced features such as:
 | Function  | Screen View |
 | ------------- | ------------- |
 | **Scientific Calculator:**<br>Calculate more complex functions using:<br>trigonometry, logarithms, absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
-| **Graphing Calculator:**   | Content Cell  |
+| **Graphing Calculator:**<br>   | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
-
 
 
 
