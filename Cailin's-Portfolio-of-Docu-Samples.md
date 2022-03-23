@@ -22,6 +22,12 @@ Here is my documentation.
 | col1text | col2text | col3text |
 
 
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
+
+
 ## **Creating Bulleted and Numbered Lists**
 
 ### Bulleted Lists:
