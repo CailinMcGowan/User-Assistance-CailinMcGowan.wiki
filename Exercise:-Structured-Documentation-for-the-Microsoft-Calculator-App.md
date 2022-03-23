@@ -36,10 +36,10 @@ Additionally, the app also contains advanced features such as:
 | <u>Scientific mode:</u><br>Calculate more complex equations using trigonometry, logarithms, <br> absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
 | <u>Graphing mode:</u><br> Create your desired functions in **Equation Mode**, then use the toggle button <br> (circled in image) to see your equation displayed in **Graphing Mode**.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> |
 | <u>Programmer mode:</u><br> Switch between different number systems (binary, decimal, hexidecimal, <br>and octal). The **Bitwise** function allows you to include logic gates, and <br> the **Bitshift** [FILL IN MORE DETAILS HERE].| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Programmer.png" width="200" height="300">  |
-| <u>Date Calculation tool:</u><br> Calculate the span of time between two dates. This mode also allows you to <br>add or subtract a specific time frame (in days, months, and/or years) from <br>any date that you choose.| Content Cell  |
+| <u>Date Calculation tool:</u><br> Calculate the span of time between two dates. This mode also allows you to <br>add or subtract a specific time frame (in days, months, and/or years) from <br>any date that you choose.| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation.PNG" width="200" height="300">  |
 | Content Cell  | Content Cell  |
 
-https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/ebdaa3cd6aa89544981bdb2334232084b3b1657d/Calculator%20Screenshot,%20Programmer.png
+https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/5c65878f5291578017812abfde4a84be2e992cf0/Calculator%20Screenshot,%20Date%20Calculation.PNG
 
 
 ### Example
