@@ -33,13 +33,13 @@ Additionally, the app also contains advanced features such as:
 
 | Function  | Screen View |
 | ------------- | ------------- |
-| **Scientific Calculator:**<br>Calculate more complex functions using:<br>trigonometry, logarithms, absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
-| **Graphing Calculator:**<br>   | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
+| **Scientific Calculator:**<br>Calculate more complex equations using trigonometry, logarithms, <br> absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
+| **Graphing Calculator:**<br> Create your desired functions in **Equation Mode** (left image), then<br>toggle into **Graphing Mode** (right image) to see them displayed visually.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
-
+https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/13204887162880d9717c61f5577686100742cc93/Calculator%20Screenshot,%20Graphing.png
 
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
