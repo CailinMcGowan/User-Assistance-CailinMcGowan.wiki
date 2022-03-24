@@ -42,7 +42,6 @@ Additionally, the app also contains advanced features such as:
 
 https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/a82d4ce9e8e4ff066398d3d38cf9860abe25579b/Calculator%20Screenshot,%20Standard.png
 
-
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 
