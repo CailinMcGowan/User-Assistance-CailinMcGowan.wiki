@@ -25,7 +25,12 @@ The app offers a range of calculator functions for both standard arithmetic oper
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 
 
-## How to Use the Calculator App
+# How to Use the Calculator App
+1. [How to Switch Between Calculator Modes](#How-to-Switch-Between-Calculator-Modes)
+2. [How to Use the Calculator App](#How-to-Use-the-Calculator-App)
 
-### Standard Functions
-### Advanced Functions
+## Standard Functions
+
+###How to Switch Between Calculator Modes
+
+## Advanced Functions
