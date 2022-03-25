@@ -55,7 +55,11 @@ You can use this mode to solve addition, subtraction, multiplication, and divisi
 - [TBD]
 
 <u>Fractions</u>
-- [TBD]
+<br>You can work with fractions using the "**1/x**" button. 
+1. Just type the number you would like to have in the denominator of your fraction, then hit the "**1/x**" button followed by the "**=**" button. This will convert your desired fraction into a decimal so that you can use it in your calculations.
+     - _For example, if you want to work with the fraction **1/5**, type **5** then hit the "**1/x** button. This should convert that fraction into the decimal **0.2**._
+2. Proceed with entering the rest of the equation you would like to solve using your converted fraction.
+     - _For example, if you want figure out what **1/5** of **25** is, your full calculation would be . This should convert that fraction into the decimal **0.2**._
 
 <u>Squaring</u>
 - [TBD]
