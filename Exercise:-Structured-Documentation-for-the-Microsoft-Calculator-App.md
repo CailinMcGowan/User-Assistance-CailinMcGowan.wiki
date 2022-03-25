@@ -17,7 +17,7 @@ The app offers a range of calculator functions for both standard arithmetic oper
 | <u>Scientific mode:</u><br>Calculate more complex equations using trigonometry, <br>logarithms, absolute values, and more  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Scientific.png" width="200" height="300">  |
 | <u>Graphing mode:</u><br> Create your desired functions in **Equation Mode**, <br>then use the toggle button  (circled in image) to see <br>your equation displayed in **Graphing Mode**.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
 | <u>Programmer mode:</u><br> Switch between different number systems (binary, <br>decimal, hexidecimal, and octal). The **Bitwise** function <br>allows you to include logic gates, and the **Bitshift** <br>function [FILL IN MORE DETAILS HERE].| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Programmer.png" width="200" height="300"> |
-| <u>Date Calculation tool:</u><br> Calculate the span of time between two dates. This <br>mode also allows you to add or subtract a time frame <br>(in days, months, and/or years) from any date that you <br>choose.| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation.PNG" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation2.PNG" width="200" height="300"> |
+| <u>Date Calculation mode:</u><br> Calculate the span of time between two dates. This <br>mode also allows you to add or subtract a time frame <br>(in days, months, and/or years) from any date that you <br>choose.| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation.PNG" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation2.PNG" width="200" height="300"> |
 | Content Cell  | Content Cell  |
 
 
@@ -26,11 +26,25 @@ The app offers a range of calculator functions for both standard arithmetic oper
 
 
 # How to Use the Calculator App
-1. [How to Switch Between Calculator Modes](#How-to-Switch-Between-Calculator-Modes)
-2. [How to Use the Calculator App](#How-to-Use-the-Calculator-App)
+1. [How to Switch Between Calculator modes](#How-to-Switch-Between-Calculator-Modes)
+2. [How to Use Standard mode](#How-to-Use-Standard-mode)
+3. [How to Use Scientific mode](#How-to-Use-Scientific-mode)
+4. [How to Use Graphing mode](#How-to-Use-Graphing-mode)
+5. [How to Use Programmer mode](#How-to-Use-Programmer-mode)
+6. [How to Use Date Calculation mode](#How-to-Use-Date-Calculation-mode)
 
 ## Standard Functions
 
 ### How to Switch Between Calculator Modes
+
+### How to Use Standard mode
+
+### How to Use Scientific mode
+
+### How to Use Graphing mode
+
+### How to Use Programmer mode
+
+### How to Use Date Calculation mode
 
 ## Advanced Functions
