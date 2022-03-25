@@ -36,7 +36,7 @@ The app offers a range of calculator functions for both standard arithmetic oper
 ## How to Switch Between Calculator Modes
 The default option for the Microsoft Calculator is **Standard** mode, which can be used for most arithmetic calculations. If you would like to switch to one of the other Calculator modes, however, just click the menu button in the top left and select a mode from the options below.
 
-
+<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Standard.png" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Standard.png" width="200" height="300">
 
 https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/cf6667a9b2d51a43142b77d0396036e8a77011a3/Calculator,%20SwitchBtwModes.png
 
