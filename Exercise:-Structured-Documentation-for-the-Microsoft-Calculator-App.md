@@ -26,7 +26,7 @@ The app offers a range of calculator functions for both standard arithmetic oper
 
 # How to Use the Calculator App
 
-## Pages in this Section:
+### Pages in this Section:
 1. [How to Switch Between Calculator modes](#How-to-Switch-Between-Calculator-Modes)
 2. [How to Use Standard mode](#How-to-Use-Standard-mode)
 3. [How to Use Scientific mode](#How-to-Use-Scientific-mode)
