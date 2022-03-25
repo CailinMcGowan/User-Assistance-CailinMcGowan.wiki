@@ -31,6 +31,6 @@ The app offers a range of calculator functions for both standard arithmetic oper
 
 ## Standard Functions
 
-###How to Switch Between Calculator Modes
+### How to Switch Between Calculator Modes
 
 ## Advanced Functions
