@@ -22,7 +22,6 @@ The app offers a range of calculator functions for both standard arithmetic oper
 | <u>Date Calculation tool:</u><br> Calculate the span of time between two dates. This <br>mode also allows you to add or subtract a time frame <br>(in days, months, and/or years) from any date that you <br>choose.| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation.PNG" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation2.PNG" width="200" height="300"> |
 | Content Cell  | Content Cell  |
 
-https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/d63293f93ed99002d27a2368c30f9a75d17d59b1/Calculator%20Screenshot,%20Programmer.png
 
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
