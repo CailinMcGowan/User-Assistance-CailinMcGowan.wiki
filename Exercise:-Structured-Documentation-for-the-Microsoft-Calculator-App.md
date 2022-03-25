@@ -17,7 +17,6 @@ The app offers a range of calculator functions for both standard arithmetic oper
 | <u>Graphing mode:</u><br> Create your desired functions in **Equation Mode**, <br>then use the toggle button  (circled in image) to see <br>your equation displayed in **Graphing Mode**.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing.png" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Graphing2.png" width="200" height="300"> |
 | <u>Programmer mode:</u><br> Switch between different number systems (binary, <br>decimal, hexidecimal, and octal). The **Bitwise** function <br>allows you to include logic gates, and the **Bitshift** <br>function [FILL IN MORE DETAILS HERE].| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Programmer.png" width="200" height="300"> |
 | <u>Date Calculation mode:</u><br> Calculate the span of time between two dates. This <br>mode also allows you to add or subtract a time frame <br>(in days, months, and/or years) from any date that you <br>choose.| <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation.PNG" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Date%20Calculation2.PNG" width="200" height="300"> |
-| Content Cell  | Content Cell  |
 
 
 ### Example
@@ -35,6 +34,11 @@ The app offers a range of calculator functions for both standard arithmetic oper
 6. [How to Use Date Calculation mode](#How-to-Use-Date-Calculation-mode)
 
 ## How to Switch Between Calculator Modes
+The default option for the Microsoft Calculator is **Standard** mode, which can be used for most arithmetic calculations. If you would like to switch to one of the other Calculator modes, however, just click the menu button in the top left and select a mode from the options below.
+
+
+
+https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/cf6667a9b2d51a43142b77d0396036e8a77011a3/Calculator,%20SwitchBtwModes.png
 
 ## How to Use Standard mode
 
