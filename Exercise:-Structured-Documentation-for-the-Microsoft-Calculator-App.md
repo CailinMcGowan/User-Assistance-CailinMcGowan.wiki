@@ -1,18 +1,16 @@
 # Table of Contents
 1. [About the Calculator App](#About-the-Calculator-App)
 2. [How to Use the Calculator App](#How-to-Use-the-Calculator-App)
+<br>
 
+# About the Calculator App
 
-# The Microsoft Calculator App
-
-## About the Calculator App
-
-### **Summary**
+## **Summary**
 The calculator app offers both standard features for doing basic arithmetic as well as some optional advanced features for more specialized calculations. This guide will explain what the calculator app can do, as well as how to use the app's features to fit your needs.
-
-### **Detailed Overview**
+<br>
+## **Detailed Overview**
 The app offers a range of calculator functions for both standard arithmetic operations as well as more advanced calculations or conversions. These features include:
-
+<br>
 | Function  | Screen View |
 | ------------- | ------------- |
 | <u>Standard mode:</u><br>Calculate using standard arithmetic operations including <br>addition, subtraction, multiplication, and division. This <br>mode also allows you to use decimals, percentages, <br>negative numbers, fractions, square roots, and exponents.  | <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator%20Screenshot,%20Standard.png" width="200" height="300"> |
