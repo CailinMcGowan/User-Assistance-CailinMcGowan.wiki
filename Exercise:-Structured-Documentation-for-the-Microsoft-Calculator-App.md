@@ -33,18 +33,14 @@ The app offers a range of calculator functions for both standard arithmetic oper
 5. [How to Use Programmer mode](#How-to-Use-Programmer-mode)
 6. [How to Use Date Calculation mode](#How-to-Use-Date-Calculation-mode)
 
-## Standard Functions
+## How to Switch Between Calculator Modes
 
-### How to Switch Between Calculator Modes
+## How to Use Standard mode
 
-### How to Use Standard mode
+## How to Use Scientific mode
 
-### How to Use Scientific mode
+## How to Use Graphing mode
 
-### How to Use Graphing mode
+## How to Use Programmer mode
 
-### How to Use Programmer mode
-
-### How to Use Date Calculation mode
-
-## Advanced Functions
+## How to Use Date Calculation mode
