@@ -11,9 +11,7 @@
 The calculator app offers both standard features for doing basic arithmetic as well as some optional advanced features for more specialized calculations. This guide will explain what the calculator app can do, as well as how to use the app's features to fit your needs.
 
 ### **Detailed Overview**
-- In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details.
-
-The app offers a range of calculator functions, including both standard arithmetic operations as well as tools for more advanced calculations and conversions. These features include:
+The app offers a range of calculator functions for both standard arithmetic operations as well as more advanced calculations or conversions. These features include:
 
 | Function  | Screen View |
 | ------------- | ------------- |
