@@ -22,6 +22,7 @@ The app offers a range of calculator functions for both standard arithmetic oper
 ### Example
 - In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept.
 
+<br>
 
 # How to Use the Calculator App
 
@@ -40,9 +41,31 @@ The default option for the Microsoft Calculator is **Standard** mode, which can 
 
 <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator,%20SwitchBtwModes.png" width="200" height="300"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator,%20SwitchBtwModes2.png" width="200" height="300">
 
-https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/39edac4ee83fd57d27d4d147a211f0cd4201efff/Calculator,%20SwitchBtwModes2.png
-
 ## How to Use Standard mode
+### Basic Arithmetic Calculations
+In this mode, you can use addition, subtraction, multiplication, and division.
+1. Use the number buttons and the arithmetic function buttons to type the equation you would like to solve. If you would like to include a decimal in your equation, use the "**.**" button to insert it.
+     - _For example, if you want to add the numbers **33.53** and **21.42** together, you would enter **33.53 + 21.42**_
+2. When you have entered the entire equation, hit the blue "**=**" button to calculate the answer. Your answer will appear in bold numbers on the calculator screen.
+
+<img src="https://github.com/CailinMcGowan/User-Assistance-CailinMcGowan/blob/main/Calculator,%20UseStandardMode.png" width="200" height="300">
+
+### Other features in Standard Mode:
+<u>Percentages</u>
+- [TBD]
+
+<u>Fractions</u>
+- [TBD]
+
+<u>Squaring</u>
+- [TBD]
+
+<u>Square Roots</u>
+- [TBD]
+
+<u>Using Negative Numbers</u>
+- [TBD]
+
 
 ## How to Use Scientific mode
 
